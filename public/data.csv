@@ -1,0 +1,147 @@
+path,label,description,source
+/,Chris Golden,"Senior software engineer in the Denver metro. A decade across insurance, e-commerce and financial services, most recently leading a team of ten at Charles Schwab. The work, the history and how to get in touch are inside.",
+/experience,Experience,"Seven roles across IT consulting, insurance, print logistics, e-commerce and financial services, and the two degrees behind them.",Experience.astro
+/experience/schwab-manager,Software Engineering Manager,"Charles Schwab, Feb 2022 to Nov 2025. Led a team of ten across Denver, Austin and remote in a regulated financial-services environment.",Experience.astro
+/experience/schwab-engineer,Senior Software Engineer,"Charles Schwab, Aug 2019 to Feb 2022. Microservices in .NET, Angular, MongoDB and SQL Server.",Experience.astro
+/experience/clarity,Software Engineer,"Clarity Ventures, May 2018 to Aug 2019. Built a microservice e-commerce platform from the ground up: the same reference architecture this platform now runs.",Experience.astro
+/experience/propago,Software Engineer,"The Propago Platform, Jan 2017 to Nov 2017. Bulk checkout over parsed mailing lists, multi-carrier shipping estimates, background jobs and real-time status.",Experience.astro
+/experience/progressive-dev,Applications Programmer,"Progressive Insurance, May 2015 to Jan 2017. Fraud-prevention payment throttling, PCI-compliance work and policy-conversion workflows.",Experience.astro
+/experience/progressive-supervisor,Contact Center Supervisor,"Progressive Insurance, Jun 2011 to May 2015. Led customer-facing teams for four years before moving into engineering.",Experience.astro
+/experience/technowledge,"Co-Owner, IT Consultant","Technowledge Inc, Oct 2010 to Apr 2011.",Experience.astro
+/experience/education,Education,Two degrees from the University of Colorado Colorado Springs.,Education.astro
+/experience/education/cs,"BS, Computer Science","2015. Algorithms, operating systems, compiler design, networks, parallel computing and web security, earned while working full-time.",Education.astro
+/experience/education/comms,"BA, Applied Communication","2011. Professional and technical communication, persuasion and group dynamics.",Education.astro
+/portfolio,Portfolio,"A platform I designed, built and run: twelve repositories behind one sign-in, deployed and monitored in production.",Portfolio.astro
+/portfolio/applications,Applications,"Ten applications and two shared libraries, each with the decision behind it.",Portfolio.astro
+/portfolio/how-it-is-built,How it is built,"The reference architecture, the telemetry, the operations behind it and the testing method.",architecture.astro
+/portfolio/applications/identity,Identity,"OIDC provider for every interactive app: local credentials, external login, passkeys and multi-factor, with an admin UI over both stores.",Portfolio.astro
+/portfolio/applications/identity/identityserver,Duende IdentityServer 8,The authorization server issuing tokens for the whole platform.,tech.ts
+/portfolio/applications/identity/webauthn,Passkeys and WebAuthn,Phishing-resistant sign-in on the real production login path.,tech.ts
+/portfolio/applications/identity/sqlserver,SQL Server,Configuration and operational stores share one data model.,tech.ts
+/portfolio/applications/identity/stryker,Stryker,Mutation testing over the identity code.,tech.ts
+/portfolio/applications/inventory,Inventory,"Tracks what you own: serial numbers, warranties and service history, with an assistant that answers from the product manuals.",Portfolio.astro
+/portfolio/applications/inventory/angular,Angular 22,Single-page client that never holds a token.,tech.ts
+/portfolio/applications/inventory/dotnet,.NET 10,The backend runtime.,tech.ts
+/portfolio/applications/inventory/duende-bff,Duende BFF,"Owns tokens, CSRF and proxying over YARP so the browser never sees a token.",tech.ts
+/portfolio/applications/churches,Churches,"Church search across the United States by location, worship style and denomination, with moderated community corrections.",Portfolio.astro
+/portfolio/applications/churches/angular-ssr,Angular 22 SSR,Server-side rendered so search engines can index it.,tech.ts
+/portfolio/applications/churches/node-bff,Node BFF,Express and openid-client sharing one process with the renderer.,tech.ts
+/portfolio/applications/churches/leaflet,Leaflet,Map rendering for location search.,tech.ts
+/portfolio/applications/librarian,Librarian,"Catalogues a PlayStation library: games, collections and consoles, with server-driven tables and admin workflows.",Portfolio.astro
+/portfolio/applications/librarian/angular-ssr,Angular 22 SSR,Shares the renderer and BFF pattern with Churches.,tech.ts
+/portfolio/applications/librarian/tailwind,Tailwind CSS 4,Utility styling held to a documented design system by lint gates.,tech.ts
+/portfolio/applications/librarian/tanstack-table,TanStack Table,Server-driven tables over the Curator API.,tech.ts
+/portfolio/applications/curator,Curator,"PlayStation game-curation API: raw parameterized SQL, and a pure JWT resource server pinned against algorithm confusion.",Portfolio.astro
+/portfolio/applications/curator/python,Python 3.14,The runtime.,tech.ts
+/portfolio/applications/curator/fastapi,FastAPI,The web framework.,tech.ts
+/portfolio/applications/curator/postgres,PostgreSQL,Raw psycopg rather than an ORM.,tech.ts
+/portfolio/applications/curator/openapi,OpenAPI,The published contract.,tech.ts
+/portfolio/applications/manuals,Manuals,Streaming chat API for manual discovery with durable history and cached reads.,Portfolio.astro
+/portfolio/applications/manuals/azure-openai,Azure OpenAI,The model behind the assistant.,tech.ts
+/portfolio/applications/manuals/redis,Redis,Durable history and cached reads.,tech.ts
+/portfolio/applications/manuals/sse,Server-sent events,Streams tokens to the client.,tech.ts
+/portfolio/applications/products,Products,"OData v4 API: public query flexibility, writes enforced from the JWT subject claim.",Portfolio.astro
+/portfolio/applications/products/odata,OData v4,The query surface.,tech.ts
+/portfolio/applications/products/mongodb,MongoDB,The document store behind the entity model.,tech.ts
+/portfolio/applications/products/dotnet,.NET 10,The runtime.,tech.ts
+/portfolio/applications/directory,Directory,"Church directory API: search, lookup and moderated corrections as vertical slices over bare ADO.NET.",Portfolio.astro
+/portfolio/applications/directory/aspnetcore,ASP.NET Core 10,Minimal API on C# 14.,tech.ts
+/portfolio/applications/directory/sqlserver,SQL Server,Full-text search over the directory.,tech.ts
+/portfolio/applications/directory/openapi,OpenAPI,The published contract.,tech.ts
+/portfolio/applications/functions,Functions,"Queue and timer orchestration: church crawling, extraction and enrichment, email, and game-library jobs.",Portfolio.astro
+/portfolio/applications/functions/azure-functions,Azure Functions v4,Isolated worker on the consumption tier.,tech.ts
+/portfolio/applications/functions/service-bus,Service Bus,Queues driving the background work.,tech.ts
+/portfolio/applications/functions/ai-enrichment,AI enrichment,Extraction and enrichment of crawled church data.,tech.ts
+/portfolio/applications/infrastructure,Infrastructure,Fleet health dashboard with per-service checks and live visibility.,Portfolio.astro
+/portfolio/applications/infrastructure/signalr,SignalR,Live updates to the dashboard.,tech.ts
+/portfolio/applications/infrastructure/service-bus,Service Bus,Raises an alert on every state transition.,tech.ts
+/portfolio/applications/infrastructure/healthchecks,HealthChecks,One check per dependency.,tech.ts
+/portfolio/applications/shared,Shared,The .NET cross-app library. One repository and one package on a private feed.,Portfolio.astro
+/portfolio/applications/shared/dotnet,.NET 10,Class library targeting the fleet runtime.,tech.ts
+/portfolio/applications/shared/gh-packages,GitHub Packages,Private NuGet and npm feeds.,tech.ts
+/portfolio/applications/modules,Modules,The npm counterpart. Its module today is the seeded random-walk engine behind the scheduled browser journeys.,Portfolio.astro
+/portfolio/applications/modules/typescript,TypeScript,The language.,tech.ts
+/portfolio/applications/modules/gh-packages,GitHub Packages,Private NuGet and npm feeds.,tech.ts
+/portfolio/how-it-is-built/stack,The stack,Nine capability layers holding 67 technology chips.,Stack.astro
+/portfolio/how-it-is-built/stack/frontend,Frontend,SSR where search visibility pays for it and a single-page client where it does not.,Stack.astro
+/portfolio/how-it-is-built/stack/backend,Backend,"Three BFF instances on two implementations; in both, the browser never holds a token.",Stack.astro
+/portfolio/how-it-is-built/stack/identity-security,Identity and security,"One identity plane, one data-protection key ring, and managed identity for every cloud credential.",Stack.astro
+/portfolio/how-it-is-built/stack/data,Data,Each store chosen for its access pattern. All self-hosted.,Stack.astro
+/portfolio/how-it-is-built/stack/integration,Integration and messaging,Queues and timers drive the background work; outbound calls are budgeted so no job exhausts a quota.,Stack.astro
+/portfolio/how-it-is-built/stack/observability,Observability,"Self-hosted collection, metrics, traces and logs under one field convention.",Stack.astro
+/portfolio/how-it-is-built/stack/cloud,Cloud and delivery,"Cloud compute on consumption tiers, self-hosted data, and CI that stores no cloud secret.",Stack.astro
+/portfolio/how-it-is-built/stack/quality,Quality and practice,"A quality gate per repository, coverage counted in truth tables, and seeded browser journeys against production.",Stack.astro
+/portfolio/how-it-is-built/stack/this-site,This site,"Static Astro on Tailwind, a browser gate before every deploy, shipped to self-hosted IIS.",Stack.astro
+/portfolio/how-it-is-built/architecture,Architecture,"The reference architecture and the decisions that produced it, each with its constraint and its rejected alternative.",architecture.astro
+/portfolio/how-it-is-built/architecture/diagram,Reference diagram,"Clients, the BFF edge, services on Azure, self-hosted data, and the observability plane.",FleetDiagram.astro
+/portfolio/how-it-is-built/architecture/identity-plane,"One identity plane, three BFFs","Nine applications behind one sign-in with three different frontends. One authorization server, three BFFs, one rule: the browser never holds a token.",architecture.astro
+/portfolio/how-it-is-built/architecture/idle-connections,Idle connections on App Service,"The platform reaps idle outbound flows after about four minutes. One connection policy, written idiomatically in three runtimes.",architecture.astro
+/portfolio/how-it-is-built/architecture/observability-failure-modes,Observability against its own failure modes,Monitoring that only works when things work is worse than none. Absence is detected by rules written to describe absence.,architecture.astro
+/portfolio/how-it-is-built/architecture/reliability,Reliability,"Health checks per dependency, an external prober, seeded browser journeys twice a day, and alerts where missing data cannot read as healthy.",architecture.astro
+/portfolio/how-it-is-built/architecture/security,Security,"One identity plane, no tokens in the browser, managed identity for every control-plane credential, and dependency-confusion pinning.",architecture.astro
+/portfolio/how-it-is-built/architecture/cost,Cost optimization,Cloud compute stays on free and consumption tiers; the datastores and observability stack are self-hosted.,architecture.astro
+/portfolio/how-it-is-built/architecture/operational-excellence,Operational excellence,"Self-hosted telemetry, one log field convention across three runtimes, and runbooks instead of tribal knowledge.",architecture.astro
+/portfolio/how-it-is-built/architecture/performance,Performance efficiency,"Measured before chosen: a dependency avoided, a stylesheet cut by a quarter, and tables paged on the server.",architecture.astro
+/portfolio/how-it-is-built/observability,Observability,"Designed against its own failure modes. Missing telemetry is treated as risk, not as quiet.",Observability.astro
+/portfolio/how-it-is-built/observability/absence,Absence must never mean health,"Alert rules treat no-data as a deliberate state, detected by expressions written to describe absence.",Observability.astro
+/portfolio/how-it-is-built/observability/emitted-on-failure,A failure-only metric does not exist,"Groupings are driven from known key sets so every combination reports, zeroes included.",Observability.astro
+/portfolio/how-it-is-built/observability/deliberate-gaps,Some instrumentation is left out,Identity ships without SqlClient tracing because it would double-count the service graph.,Observability.astro
+/portfolio/how-it-is-built/observability/trace-context,Trace context crosses languages by hand,The Python service stamps W3C traceparent onto messages where the vendor plugin has no stable release.,Observability.astro
+/portfolio/how-it-is-built/observability/synthetic,Synthetic traffic on the real login path,Seeded browser walkers sign in with passkeys twice a day. A printed seed replays any walk.,Observability.astro
+/portfolio/how-it-is-built/observability/pipeline,The telemetry pipeline,"OTLP into a collector, then metrics, traces and logs to three stores under one field convention.",Observability.astro
+/portfolio/how-it-is-built/observability/pipeline/opentelemetry,OpenTelemetry,The instrumentation standard across all three runtimes.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/alloy,Grafana Alloy,The collector every service exports to.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/prometheus,Prometheus,Metrics store.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/tempo,Tempo,Trace store and the service graph.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/elasticsearch,Elasticsearch,Structured logs from three runtimes.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/grafana,Grafana,Dashboards and alert rules provisioned from files.,tech.ts
+/portfolio/how-it-is-built/observability/pipeline/uptime-kuma,Uptime Kuma,Probes the fleet from outside the metrics pipeline.,tech.ts
+/portfolio/how-it-is-built/operations,Operations,"Self-hosted datastores and telemetry, so resilience, recoverability and the security boundary are designed rather than bought.",Operations.astro
+/portfolio/how-it-is-built/operations/tls,TLS everywhere,"One wildcard certificate, validated over DNS, deployed by post-renewal hooks and verified per endpoint.",Operations.astro
+/portfolio/how-it-is-built/operations/backups,Backups that restore,"Checksummed backups with a restore-verify pass, and retention in one shared helper because the prune is what can destroy the thing.",Operations.astro
+/portfolio/how-it-is-built/operations/health,Health watched and alerts delivered,"Watchers record alert state only once delivery has succeeded. Host, VM and cloud each watch the others.",Operations.astro
+/portfolio/how-it-is-built/operations/boundary,A boundary rebuilt daily,Firewall rules are rebuilt from published feeds and a watcher alerts if the refresh goes stale.,Operations.astro
+/portfolio/how-it-is-built/operations/patching,Patching as a decision,"A compatibility gate resolves a new binary's imports against the real loader, because a version number cannot predict a missing entry point.",Operations.astro
+/portfolio/how-it-is-built/operations/capacity,Capacity and storage,"A mirrored pool with scheduled scrubs, drive-failure watchers, and retention enforced host-wide.",Operations.astro
+/portfolio/how-it-is-built/operations/hosts,What runs where,Eight services across one Windows Server host and a Hyper-V VM.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/sqlserver,SQL Server 2019,"Backs Identity, Directory and the Functions jobs.",Operations.astro
+/portfolio/how-it-is-built/operations/hosts/postgres,PostgreSQL 17,Backs Curator and the Functions jobs.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/mongodb,MongoDB 8,Backs Products.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/redis,Redis,"Backs BFF sessions, caches and outbound API budgets.",Operations.astro
+/portfolio/how-it-is-built/operations/hosts/elastic,Elasticsearch and Kibana,Structured logs from every service.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/iis,IIS and WebDeploy,Serves this site.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/grafana-vm,"Grafana, Prometheus, Tempo, Alloy",The observability plane in Docker Compose on a Hyper-V VM.,Operations.astro
+/portfolio/how-it-is-built/operations/hosts/uptime-kuma,Uptime Kuma,External probes of the fleet.,Operations.astro
+/portfolio/how-it-is-built/method,Method,"How much testing a change owes, and the rules every repository holds to.",method.astro
+/portfolio/how-it-is-built/method/coverage,How many tests a branch needs,"An interactive explainer: path coverage, the common shortcut, and the MC/DC minimum.",Coverage.astro
+/portfolio/how-it-is-built/method/coverage/states,The four unit states,"Won, Open, Escalated and Parked. Every branch is a permanent row.",Coverage.astro
+/portfolio/how-it-is-built/method/coverage/growth,How the count grows,Path coverage grows as two to the k; the MC/DC minimum grows as k plus one.,Coverage.astro
+/portfolio/how-it-is-built/method/coverage/table,Find the tests,A truth table over two conditions showing which rows are required and which is redundant.,Coverage.astro
+/portfolio/how-it-is-built/method/coverage/pyramid,Nothing is lost,"A branch a unit test cannot reach moves up to E2E, synthetic or manual, and stays documented.",Coverage.astro
+/portfolio/how-it-is-built/method/coverage/decisions,The decisions behind it,"Which criterion, whether to prune unreachable rows, and what to do with a branch a unit cannot reach.",Coverage.astro
+/portfolio/how-it-is-built/method/house-rules,House rules,Fourteen rules every repository holds to. Personal expression rather than part of the hiring argument.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/no-empty-strings,No empty strings,Absence is null. Unknown must not turn into known to be blank.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/strongest-type,The strongest type available,"A UUID is a Guid, an instant is a DateTimeOffset, a closed set is an enum.",HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/utc,"DateTimeOffset, in UTC, everywhere",Kind ambiguity is a standing timezone bug.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/no-null-collections,No nullable collections,"A collection is empty, never null, so nothing downstream checks twice.",HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/whitespace,IsNullOrWhiteSpace,Whitespace-only is not a value.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/comments,Comments are not documentation,A comment fails no gate when it goes stale.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/vertical-slices,"Vertical slices, not layers",Group by feature so a change lands in one place.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/string-comparison,State the string comparison,Culture-sensitive defaults are latent locale bugs.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/no-null-forgiving,No null-forgiving operator,Fix the type or the flow instead of silencing the proof.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/durable-id,E2E selects by durable id,"Never a class, a position or copy, which track styling rather than identity.",HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/generated-data,Test data is generated,A magic literal encodes a shape and stays green when the general case fails.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/no-logic-in-tests,Zero logic in a unit test,A branching test has more paths than its name can describe.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/opentelemetry,Observability is OpenTelemetry,No ad-hoc logging. Spans and metrics on one structured channel.,HardLines.astro
+/portfolio/how-it-is-built/method/house-rules/framework-first,Framework utilities first,No authored CSS. The framework's utilities and components carry the styling.,HardLines.astro
+/about,About,"Teaching and volunteering, life outside work, and how to reach me.",About.astro
+/about/community,Community,"Teaching computer science to high school students since 2015, and answering questions on Stack Overflow since 2013.",Community.astro
+/about/community/stack-overflow,Stack Overflow,"Answers on C#, ASP.NET Core, logging and testing since 2013.",Community.astro
+/about/community/code-org,Code.org,"Volunteer educator, 2015 to present.",Community.astro
+/about/community/teals,TEALS,"Volunteer educator co-teaching computer science in high schools, 2018 to present.",Community.astro
+/about/personal,Personal,"Family in Lone Tree, Colorado, snowboarding when the snow allows, and a dog.",About.astro
+/about/contact,Contact,"Open to senior software engineering roles. Reach me through LinkedIn or GitHub.",Contact.astro
+/about/contact/github,GitHub,github.com/crgolden,Contact.astro
+/about/contact/linkedin,LinkedIn,linkedin.com/in/crgolden,Contact.astro
+/about/contact/stack-overflow,Stack Overflow,stackoverflow.com/users/2557682,Contact.astro
+/about/contact/location,Location,"Lone Tree, Colorado, in the Denver metro.",Contact.astro

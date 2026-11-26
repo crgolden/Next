@@ -1,0 +1,7 @@
+{
+  "ports": {
+    "static": 4322
+  },
+  "bddFeatures": "e2e/features/*.feature",
+  "bddSteps": "e2e/steps/*.ts"
+}
